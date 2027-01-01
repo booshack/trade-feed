@@ -7,7 +7,17 @@
 <language>en</language>
 <ttl>15</ttl>
 <atom:link href="https://booshack.github.io/trade-feed/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Fri, 01 Jan 2027 02:30:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 13:00:00 +0000</lastBuildDate>
+<item>
+<title>📅 Netflix’s New Releases Coming in January 2027 · THR</title>
+<link>https://www.hollywoodreporter.com/tv/tv-news/netflix-january-2027-new-releases-movies-tv-1236788525/</link>
+<guid isPermaLink="true">https://www.hollywoodreporter.com/tv/tv-news/netflix-january-2027-new-releases-movies-tv-1236788525/</guid>
+<pubDate>Fri, 01 Jan 2027 13:00:00 +0000</pubDate>
+<category>Release &amp; first look</category>
+<source url="https://www.hollywoodreporter.com/feed/">THR</source>
+<media:content url="https://www.hollywoodreporter.com/wp-content/uploads/2027/01/Netflix-January-2027.jpg?w=1296&amp;h=730&amp;crop=1" medium="image"/>
+<description>&lt;p&gt;&lt;img src=&quot;https://www.hollywoodreporter.com/wp-content/uploads/2027/01/Netflix-January-2027.jpg?w=1296&amp;amp;h=730&amp;amp;crop=1&quot; alt=&quot;&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;📅 Release &amp;amp; first look&lt;/b&gt; · THR&lt;/p&gt;&lt;p&gt;Take a look at the movies and TV shows that are hitting the streaming service this month.&lt;/p&gt;</description>
+</item>
 <item>
 <title>📚 Sri Ramakrishna Two-Part Biopic in the Works From ‘Avijatrik’ Director Subhrajit Mitra (EXCLUSIVE) · Variety</title>
 <link>https://variety.com/2026/film/news/sri-ramakrishna-biopic-subhrajit-mitra-1236985996/</link>
@@ -1522,16 +1532,6 @@
 <source url="https://www.hollywoodreporter.com/feed/">THR</source>
 <media:content url="https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Grace-Reiter-NBT-temp-getty-H-2026.png?w=1440&amp;h=810&amp;crop=1" medium="image"/>
 <description>&lt;p&gt;&lt;img src=&quot;https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Grace-Reiter-NBT-temp-getty-H-2026.png?w=1440&amp;amp;h=810&amp;amp;crop=1&quot; alt=&quot;&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;🎭 Casting&lt;/b&gt; · THR&lt;/p&gt;&lt;p&gt;With her unhinged and absurdist humor, the 25-year-old quickly captured fans on social media. She&amp;#x27;s now showcasing her talent to a wider audience with her casting on NBC&amp;#x27;s legendary sketch comedy series&amp;#x27; 52nd season.&lt;/p&gt;</description>
-</item>
-<item>
-<title>🛠️ New James Bond Video Game In the Works From Amazon MGM and IO Interactive · THR</title>
-<link>https://www.hollywoodreporter.com/business/digital/new-james-bond-007-first-light-video-game-coming-1236780043/</link>
-<guid isPermaLink="true">https://www.hollywoodreporter.com/business/digital/new-james-bond-007-first-light-video-game-coming-1236780043/</guid>
-<pubDate>Fri, 18 Dec 2026 15:19:22 +0000</pubDate>
-<category>In development</category>
-<source url="https://www.hollywoodreporter.com/feed/">THR</source>
-<media:content url="https://www.hollywoodreporter.com/wp-content/uploads/2026/12/007FirstLight_Screenshots_04.png?crop=0px%2C8px%2C3840px%2C2148px&amp;resize=1440%2C810" medium="image"/>
-<description>&lt;p&gt;&lt;img src=&quot;https://www.hollywoodreporter.com/wp-content/uploads/2026/12/007FirstLight_Screenshots_04.png?crop=0px%2C8px%2C3840px%2C2148px&amp;amp;resize=1440%2C810&quot; alt=&quot;&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;🛠️ In development&lt;/b&gt; · THR&lt;/p&gt;&lt;p&gt;The sequel to this year&amp;#x27;s &amp;#x27;007 First Light&amp;#x27; does not yet have a release date.&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
